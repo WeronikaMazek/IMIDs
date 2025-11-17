@@ -50,7 +50,7 @@ Defines three gene lists:
 ***Why this matters:*** Shows how much you're expanding beyond the original study.
 
 
-# Section 2: Load and Prepare Data
+## Section 2: Load and Prepare Data
 
 *What it does:*
 
