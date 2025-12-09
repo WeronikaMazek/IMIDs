@@ -1,0 +1,2 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","RichFactor","FoldEnrichment","zScore","pvalue","p.adjust","qvalue","geneID","Count"
+"Genetic Information Processing","Translation","hsa03010","Ribosome","22/228","164/5511",0.134146341463415,3.24245827984596,6.05611511199073,7.8936916798044e-07,0.000225759582042406,0.000225759582042406,"6193/6175/6217/6142/6209/64960/64949/6192/11224/6187/23521/65005/6130/740/124995/6132/6157/6137/65003/64963/64975/100529239",22

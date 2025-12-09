@@ -1,0 +1,2 @@
+"ID","Description","GeneRatio","BgRatio","RichFactor","FoldEnrichment","zScore","pvalue","p.adjust","qvalue","geneID","Count"
+"GO:0030686","90S preribosome","12/1643","24/12123",0.5,3.68928788800974,5.2214780735227,2.05482248769898e-05,0.0128631887729956,0.0128631887729956,"PES1/KRI1/IMP4/SLX9/NOL6/IMP3/RRP7BP/TBL3/NOC4L/NOC2L/RRP7A/PWP2",12
