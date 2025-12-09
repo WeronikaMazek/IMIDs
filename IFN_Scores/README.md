@@ -70,6 +70,8 @@ Converts data to numeric format
 If mapping success rate <80%, check Ensembl ID format:
 Missing gene symbols will be dropped from analysis
 
+## Section 3 & 4 were filtering and selection steps, but were removed from this version. 
+
 ## Section 5: Data Normalisation
 
 *What it does:*
