@@ -100,7 +100,7 @@ expr_df <- data.frame(
 
 # Log scale for better visualisation
 ggplot(expr_df, aes(x = log10(MeanExpression + 1), fill = Status, color = Status)) +
-  geom_density(alpha = 0.75, size = 0.5) +  # alpha closer to 1, thicker outline
+  geom_density(alpha = 0.75, linewidth = 0.5) +  # alpha closer to 1, thicker outline
   labs(x = "log10(Mean counts + 1)", y = "Density",
        title = "Expression distribution before vs after filtering") +
   scale_fill_manual(values = c("Before filtering" = "#003366",  # dark blue
@@ -129,4 +129,5 @@ resultsNames(dds)
 saveRDS(dds, "~/DESeq2/results/dds_disease_sex_age_groups_final.rds")
 
 # Use to reload
-#dds <- readRDS("dds_disease_sex_age_final.rds")
+#dds <- readRDS("~/DESeq2/results/dds_disease_sex_age_groups_final.rds")
+
