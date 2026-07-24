@@ -10,8 +10,11 @@ Table 5).
    log2-transformed TPM).
 2. `11_ifn_scores_og_divided_by_sex.R` — stratifies both scores by biological sex within
    each diagnosis.
-3. `12_ifn_scores_pairwise_statistics.R` — Wilcoxon rank-sum tests with Bonferroni
-   correction, Cohen's d effect sizes (Table 5).
+3. `12_ifn_scores_pairwise_statistics.R` — original Wilcoxon rank-sum tests with
+   Bonferroni correction, Cohen's d effect sizes. **Note:** Table 5's final published
+   numbers come from the consolidated `../04_IFN_Score_Statistics/scripts/ifn_stats.R`
+   instead (same test/correction/effect-size convention, run identically across both
+   original and extended scores) — kept here for history, not the source of the table.
 4. `13_ifn_final_plots.R` / `13b_ifn_final_plots_clean.R` — final publication plots
    (boxplots, violin plots, combined figures).
 

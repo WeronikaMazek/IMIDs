@@ -15,6 +15,7 @@ order they were run; each folder pairs `scripts/` with the `results/` it produce
 | `Interferon_Analysis/01_Pathway_Expression` | §2.7 (intro), §3.6 | Raw expression heatmaps for El-Sherbiny (31-gene) and custom (50-gene) IFN panels |
 | `Interferon_Analysis/02_Original_IFN_Scores` | §2.7.1-2.7.3 | El-Sherbiny IFN-Score-A/B adaptation, sex-stratification, pairwise stats (Figure 5, Table 5) |
 | `Interferon_Analysis/03_Extended_IFN_Scores` | §2.7.4-2.7.7 | Extended gene panel, factor analysis (FA Score-1/2), RA-vs-autoimmune deviation score (Figures 6-9, Table 6) |
+| `Interferon_Analysis/04_IFN_Score_Statistics` | §2.7.2, §2.7.7 | Consolidated significance testing (Kruskal-Wallis, pairwise Wilcoxon+Bonferroni, Cohen's d) for Tables 5 and 6, and RA deviation sex stats |
 
 ## Notes
 
