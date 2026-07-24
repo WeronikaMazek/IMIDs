@@ -1,0 +1,8 @@
+Disease,DirectionBy,Interaction_raw_n,Interaction_raw_up,Interaction_raw_down,Interaction_raw_Female_higher,Interaction_raw_Male_higher,Interaction_fdr_n,Interaction_fdr_up,Interaction_fdr_down,Interaction_fdr_Female_higher,Interaction_fdr_Male_higher
+MCTD,male,3686,1557,2129,2155,1531,631,131,500,500,131
+PAPs,male,969,487,482,482,487,2,0,2,2,0
+RA,male,663,261,402,415,248,9,1,8,8,1
+SLE,male,807,424,383,435,372,2,0,2,2,0
+SSc,male,3929,2067,1862,1871,2058,1043,572,471,472,571
+SjS,male,3901,2161,1740,1766,2135,1094,739,355,355,739
+UCTD,male,411,156,255,256,155,0,0,0,0,0

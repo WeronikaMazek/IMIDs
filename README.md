@@ -9,7 +9,7 @@ order they were run; each folder pairs `scripts/` with the `results/` it produce
 
 | Folder | Dissertation section | Contents |
 |---|---|---|
-| `Differential_Expression/DESeq2` | §2.5.2 Model Design | Preprocessing, DESeq2 disease x sex x age model, results tables |
+| `Differential_Expression/DESeq2` | §2.5.2 Model Design, §3.4 | Preprocessing, DESeq2 disease x sex x age model, results tables, disease-sex interaction summary (Table 2) |
 | `Differential_Expression/Methods_Comparison` | §2.5.1 Method Comparison | DESeq2 vs edgeR vs limma concordance (Venn/UpSet) |
 | `Enrichment` | §2.6 Functional Enrichment | GO/KEGG enrichment on sex-biased gene sets per disease |
 | `Interferon_Analysis/01_Pathway_Expression` | §2.7 (intro), §3.6 | Raw expression heatmaps for El-Sherbiny (31-gene) and custom (50-gene) IFN panels |
