@@ -32,10 +32,13 @@ Statistical testing for Table 6 and the RA deviation score lives in the sibling 
 
 Gene lists, aligned metadata, final scores table, factor loadings, and all figures
 (correlation heatmaps in 3 palettes, parallel analysis, per-score boxplots).
-Note: the six `Figure8*_ogstyle.pdf` / `Figure9*_ogstyle.pdf` outputs of script #2 above
-were not found on disk when this repo was assembled — only the script itself was
-recovered. Re-run it against `results/ifn_final_scores_with_metadata.csv` to regenerate
-them if needed.
+
+`results/dissertation_final_figures/` — the actual Figure 8 and Figure 9 images as they
+appear in the submitted dissertation, recovered by extracting the embedded media from
+`Dissertation_Cleaned_v4.docx`. These are composites of the individual `Figure8*_ogstyle.pdf`
+/ `Figure9*_ogstyle.pdf` panels from script #2 above (4 panels merged into Figure 8, 2
+into Figure 9) - the merge itself was done outside any script (Word/Canva), so the
+individual PDF panels remain the closest thing to "source" files for these images.
 
 ## Supporting documentation
 
