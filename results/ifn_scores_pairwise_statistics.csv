@@ -1,0 +1,17 @@
+Score,group1,group2,p,p.adj,p.signif,Cohens_d,Effect
+IFN-Score-A,CTRL,MCTD,4.15e-17,1.16e-15,****,1.472,Large
+IFN-Score-A,CTRL,PAPs,0.004,0.109,ns,0.383,Small
+IFN-Score-A,CTRL,RA,1.73e-11,4.84e-10,****,0.52,Medium
+IFN-Score-A,CTRL,SjS,4.01e-39,1.12e-37,****,1.346,Large
+IFN-Score-A,CTRL,SLE,8.509999999999999e-40,2.38e-38,****,1.18,Large
+IFN-Score-A,CTRL,SSc,4.86e-15,1.36e-13,****,0.623,Medium
+IFN-Score-A,CTRL,UCTD,5.17e-7,1.45e-5,****,0.757,Medium
+IFN-Score-A,RA,SLE,4.97e-17,1.39e-15,****,0.908,Large
+IFN-Score-B,CTRL,MCTD,1.37e-14,3.84e-13,****,1.356,Large
+IFN-Score-B,CTRL,PAPs,0.115,1,ns,0.159,Small
+IFN-Score-B,CTRL,RA,2.38e-13,6.66e-12,****,0.643,Medium
+IFN-Score-B,CTRL,SjS,2.27e-32,6.359999999999999e-31,****,1.175,Large
+IFN-Score-B,CTRL,SLE,1.39e-30,3.89e-29,****,1.068,Large
+IFN-Score-B,CTRL,SSc,3.13e-14,8.76e-13,****,0.69,Medium
+IFN-Score-B,CTRL,UCTD,1.2e-7,3.36e-6,****,0.687,Medium
+IFN-Score-B,RA,SLE,5.65e-8,1.58e-6,****,0.583,Medium
